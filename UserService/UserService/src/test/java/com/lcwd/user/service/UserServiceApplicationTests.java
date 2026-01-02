@@ -14,7 +14,6 @@ class UserServiceApplicationTests {
     void contextLoads() {
     }
 
-
     @Autowired
     private RatingService ratingService;
 
@@ -24,6 +23,5 @@ class UserServiceApplicationTests {
 ////        ResponseEntity<Rating> ratingResponseEntity = ratingService.createRating(rating);
 //        System.out.println("new rating created");
 //    }
-
 
 }

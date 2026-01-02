@@ -36,7 +36,7 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User saveUser(User user) {
-        //generate  unique userid
+        //generating unique userid
         String randomUserId = UUID.randomUUID().toString();
         user.setUserId(randomUserId);
         return userRepository.save(user);
@@ -44,7 +44,6 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public List<User> getAllUser() {
-        //implement RATING SERVICE CALL: USING REST TEMPLATE
         return userRepository.findAll();
     }
 

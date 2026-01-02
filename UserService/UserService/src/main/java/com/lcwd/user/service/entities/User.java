@@ -27,7 +27,6 @@ public class User {
     private String email;
     @Column(name = "ABOUT")
     private String about;
-    //other user properties that you want
 
     @Transient
     private List<Rating> ratings=new ArrayList<>();

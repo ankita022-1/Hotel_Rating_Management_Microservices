@@ -8,5 +8,5 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/DurgeshCoder/microservice-tutorial-config
+          uri: https://github.com/ankita022-1/Hotel_Rating_Management_Configuration
           clone-on-start: true

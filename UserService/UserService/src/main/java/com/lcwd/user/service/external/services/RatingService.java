@@ -16,19 +16,11 @@ import java.util.Objects;
 @FeignClient(name = "RATING-SERVICE")
 public interface RatingService {
 
-
-    //get
-
-    //POST
-
     @PostMapping("/ratings")
     public ResponseEntity<Rating> createRating(Rating values);
 
-
-    //PUT
     @PutMapping("/ratings/{ratingId}")
     public ResponseEntity<Rating> updateRating(@PathVariable("ratingId") String ratingId, Rating rating);
-
 
     @DeleteMapping("/ratings/{ratingId}")
     public void deleteRating(@PathVariable String ratingId);

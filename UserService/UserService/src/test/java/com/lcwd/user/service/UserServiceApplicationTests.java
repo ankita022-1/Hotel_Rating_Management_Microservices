@@ -14,8 +14,8 @@ class UserServiceApplicationTests {
     void contextLoads() {
     }
 
-    @Autowired
-    private RatingService ratingService;
+//    @Autowired
+//    private RatingService ratingService;
 
   //  @Test
 //    void createRating() {

@@ -41,7 +41,7 @@ public class AuthController {
         //setting email to authresponse
         authResponse.setUserId(user.getEmail());
 
-        //setting toke to auth response
+        //setting token to auth response
         authResponse.setAccessToken(client.getAccessToken().getTokenValue());
 
         authResponse.setRefreshToken(client.getRefreshToken().getTokenValue());
